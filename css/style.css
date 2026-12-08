@@ -46,3 +46,44 @@ body {
     padding-top: 16px;
     border-radius: 8px;
 }
+
+/* Recipe Pages */
+
+.recipe-page {
+    background-color: wheat;
+    margin: 0 auto;
+    width: 700px;
+    border-radius: 8px;
+}
+
+.recipe-page img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    border: 1px solid white;
+}
+
+.home-button {
+    display: block;
+    box-sizing: border-box;
+    width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 16px;
+    border-radius: 8px;
+    background-color: lightgray;
+    text-decoration: none;
+    color: black;
+}
+
+h2 {
+    margin-left: 16px;
+}
+
+.description {
+    margin: 16px;
+}
+
+.steps {
+    padding-bottom: 16px;
+}
